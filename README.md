@@ -1,6 +1,6 @@
 # Hi, I’m asari
 
-I’m a web engineer. I work mostly with Go and TypeScript, and I’m planning to move to Tokyo.
+I’m a web engineer based in Tokyo. I work mostly with Go and TypeScript.
 
 When I’m not coding, I like watching anime and going to tech conferences.
 
