@@ -1,12 +1,12 @@
-# asari
+# Hi, I’m asari
 
-高専で学びながら、Webサービスや開発ツールを作っています。身近な不便を見つけて、実際に使える形にし、リリース後も手を入れていくのが好きです。
+I’m an engineering student at a technical college in Japan. I taught myself web development in my first year and later built a web app for my classmates to keep track of assignments and classroom duties.
 
-## 作っているもの
+When I’m not coding, I like watching anime and going to tech conferences.
 
-- **[Taskly](https://github.com/asari194617/taskly)** — 課題の締切や日直の当番をまとめて管理するサービスです。勉強する時間より、何をいつまでにやるか確認する時間が増えないように、一覧や通知を作っています。
-- **[Audacity MCP](https://github.com/asari194617/audacity-mcp)** — Audacityの画面を開かずに、macOSで音声処理やプロジェクトの書き出しができるツールです。繰り返す編集作業をコマンドで自動化できます。
+## Projects
 
-## 大事にしていること
+- [**Taskly**](https://github.com/asari194617/taskly) puts assignment deadlines and the classroom duty roster in one place.
+- [**Audacity MCP**](https://github.com/asari194617/audacity-mcp) lets you process audio and export Audacity projects on macOS without opening the desktop app.
 
-機能を作るときは、まず誰のどんな手間を減らすのかを考えます。公開したら、変更後に何が起きたかを確かめられることと、問題があったときに切り戻せることも大事にしています。最近は、Kubernetesでサービスを更新するときに、使っている人への影響をどう抑えるかに関心があります。
+I also write about what I build on [Qiita](https://qiita.com/asari194617).
